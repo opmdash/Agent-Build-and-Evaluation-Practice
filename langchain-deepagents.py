@@ -31,6 +31,9 @@ from langchain.chat_models import init_chat_model
 # 로컬 모듈: 외부 서비스 커넥터(Slack / Telegram / Email)
 from connectors import build_messaging_tools
 
+# 로컬 모듈: Notion 보고서 게시 커넥터(리서치 보고서를 Notion 페이지로 게시)
+from notion_connector import build_notion_tools
+
 # ---------------------------------------------------------------------------
 # 환경변수 & 모델
 # ---------------------------------------------------------------------------
@@ -232,6 +235,7 @@ def build_connector_tools() -> list:
     tools += _web_search_tools()
     tools += _mcp_tools()
     tools += build_messaging_tools()  # Slack / Telegram / Email (connectors.py)
+    tools += build_notion_tools()  # Notion 보고서 게시 (notion_connector.py)
     return tools
 
 
