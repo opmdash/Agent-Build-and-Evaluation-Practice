@@ -15,9 +15,12 @@ meta-harness 로 이 에이전트를 개선할 때, **무엇이 "더 나은" 결
 
 | ID | 성격 | 질의 파일 |
 |----|------|-----------|
-| Q1 (primary) | 사용자 실태 + LLM 모델별 현황 (핵심 역량 집중) | `queries/q1_primary.txt` |
-| Q2 | 기술 동향 중심 (성숙도·한계·전망) | `queries/q2_tech_trend.txt` |
+| Q1 (primary) | **2026년 최근 AI/LLM 기술 동향** (성숙도·모델별 강점·한계·전망) | `queries/q1_primary.txt` |
+| Q2 | 2026년 사용자 실태 + LLM 모델별 현황 (회귀 확인용) | `queries/q2_user_usage.txt` |
 | Q3 | 짧은 범위·엣지(빠른 판단·과도한 확장 방지) | `queries/q3_edge_scoped.txt` |
+
+> **기준 연도**: 오늘은 2026-07 이다. 모든 질의에서 "최근/최신"은 **2026년(특히 최근 6개월)**
+> 을 의미하며, 자료가 부족할 때만 기간을 넓히고 "오래된 자료"임을 명시한다.
 
 > 각 질의는 meta-harness 실행 시 커넥터가 꺼져 Notion 게시가 되지 않으므로,
 > 보고서를 `workspace/report.md` 로 저장하도록 지시한다(산출물 캡처·비교용).
