@@ -3,11 +3,11 @@
 - 작성일: 2026-07-09
 - 대상: AI 기술동향·사용자 실태 리서치 에이전트 (`ai_research_report` 스킬 + `SYSTEM_PROMPT`)
 - 방법: **질문·평가기준 세트 + meta-harness 스킬**을 이용한 자기개선(A/B) 루프
-- Notion 로그: [리서치 에이전트 meta-harness 고도화 로그](https://app.notion.com/p/398ea4a4bbe981f2bdc7cbda84cb3f02)
+- Git Repository : https://github.com/opmdash/Agent-Build-and-Evaluation-Practice
 
 ---
 
-## 0. 요약 (결론 먼저)
+## 0. 요약
 
 - **질문·평가기준 세트(2026년 기준)를 설계·구축·커밋 완료**했다. 이는 meta-harness가
   "무엇이 더 나은 결과인가"를 일관되게 판정하기 위한 대표 질의 + 7항목 루브릭이다. **재사용 가능한 핵심 산출물.**
@@ -148,8 +148,4 @@ sonnet-5(`anthropic/claude-sonnet-5`)를 OpenRouter로 큰 컨텍스트에 호�
 - `workspace_seed/skills/ai_research_report/eval/eval_set.md` — 질의·루브릭·연동법
 - `workspace_seed/skills/ai_research_report/eval/queries/*.txt` — 대표 질의 4종
 - `workspace_seed/skills/ai_research_report/SKILL.md` — (본체는 무변경, v1 변형본에만 R3 개선 적용)
-- Notion: 고도화 로그 페이지(방법론·루브릭·Round 1 가설·baseline 결과 기록)
 
-**정리**: 측정·판정 인프라(질문·평가기준 세트)와 baseline 근거는 확보했고, 개선안(v1)도 준비됐다.
-남은 것은 예산 확보 후의 A/B 실행·판정뿐이다. 근거 없는 우위를 본체에 반영하지 않는다는 원칙에 따라,
-현재 본체는 baseline 그대로 유지한다.
