@@ -6,6 +6,7 @@ __pycache__/
 .langgraph_api/
 workspace/
 mcp_servers.json
+.playwright-mcp
 
 # 이메일 트리거 런타임 상태 파일 (실행 중 값이 갱신됨)
 workspace_seed/skills/set-email-triggers/email_triggers.json
